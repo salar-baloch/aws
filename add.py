@@ -1,6 +1,6 @@
 # Simple addition in Python
 
 a = 5
-b = 3
+b = 7
 result = a + b
 print(f"{a} + {b} = {result}")
